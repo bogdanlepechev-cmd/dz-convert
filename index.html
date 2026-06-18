@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конвертер</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h2>Конвертер валют</h2>
+        <div class="input-group">
+            <label for="som-input">Сумма в сомах</label>
+            <input type="number" id="som-input" placeholder="Введите сумму" step="any">
+        </div>
+        <div id="results-block" class="results-group hidden">
+            <div class="result">
+                <span class="currency-name">Доллар США</span>
+                <span class="currency-value" id="usd-val">0.00</span>
+            </div>
+            <div class="result">
+                <span class="currency-name">Евро</span>
+                <span class="currency-value" id="eur-val">0.00</span>
+            </div>
+            <div class="result">
+                <span class="currency-name">Российский рубль</span>
+                <span class="currency-value" id="rub-val">0.00</span>
+            </div>
+            <div class="result">
+                <span class="currency-name">Тенге</span>
+                <span class="currency-value" id="ten-val">0.00</span>
+            </div>
+            <div class="result">
+                <span class="currency-name">Юань</span>
+                <span class="currency-value" id="yuan-val">0.00</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
